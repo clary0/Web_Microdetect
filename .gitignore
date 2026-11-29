@@ -1,0 +1,4 @@
+
+# Archivos locales de Firebase
+.firebase/
+firebase-debug.log
