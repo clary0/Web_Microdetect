@@ -2653,3 +2653,344 @@ h3 {
     font-size: var(--font-size-base);
     line-height: 1.6;
 }
+
+/* ===== Logo y nombre en la barra de navegación ===== */
+.main-nav {
+    height: 104px;
+}
+
+.main-nav .nav-logo {
+    gap: 14px;
+}
+
+.main-nav .nav-logo img {
+    width: 84px;
+    height: 92px;
+    border-radius: 0;
+}
+
+.nav-brand-name {
+    color: var(--ink);
+    font-size: 1.75rem;
+    font-weight: 800;
+    line-height: 1;
+    letter-spacing: -0.01em;
+}
+
+/* ===== Texto justificado ===== */
+.hero-description,
+.contact-description,
+.impact-intro > p:last-child,
+.impact-item p,
+.demo-content > p:not(.eyebrow),
+.process-step p,
+.card p,
+.plans-heading > p:last-child,
+.welcome-copy,
+.about-intro > p:last-child,
+.about-details p,
+.app-download-page > p:not(.eyebrow),
+.download-description,
+.download-note,
+.download-step-card p,
+.about-info-card p,
+.about-mission-copy > p:not(.eyebrow),
+.about-principle p,
+.footer-brand-block > p,
+.footer-contact-block > p,
+.privacy-notice p,
+.privacy-card > p:not(.eyebrow):not(.privacy-updated) {
+    text-align: justify;
+    hyphens: auto;
+}
+
+.plans-heading > p:last-child {
+    text-align-last: center;
+}
+
+/* ===== Aviso de privacidad ===== */
+.privacy-consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: var(--ink);
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.contacto-card .privacy-consent input {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin: 2px 0 0;
+    padding: 0;
+    accent-color: var(--teal);
+    cursor: pointer;
+}
+
+.privacy-consent a,
+.privacy-notice a,
+.privacy-card a:not(.privacy-back) {
+    color: var(--teal-dark);
+    font-weight: 700;
+}
+
+.privacy-notice {
+    margin-top: 22px;
+    padding-top: 18px;
+    border-top: 1px solid rgba(53, 122, 189, 0.24);
+}
+
+.privacy-notice h3 {
+    margin: 0 0 8px;
+    color: var(--ink);
+    font-size: var(--font-size-base);
+}
+
+.privacy-notice p {
+    margin: 0 0 8px;
+    color: var(--ink);
+    font-size: var(--font-size-sm);
+    line-height: 1.6;
+}
+
+.privacy-page {
+    width: min(860px, calc(100% - 40px));
+    margin: 0 auto;
+    padding: clamp(32px, 5vw, 56px) 0;
+}
+
+.privacy-card {
+    padding: clamp(24px, 4vw, 44px);
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow);
+}
+
+.privacy-card h1 {
+    margin: 8px 0 4px;
+    color: var(--ink);
+    font-size: clamp(2rem, 5vw, 2.6rem);
+}
+
+.privacy-card h2 {
+    margin: 26px 0 8px;
+    color: var(--ink);
+    font-size: var(--font-size-xl);
+}
+
+.privacy-card > p {
+    margin: 0 0 10px;
+    color: #000000;
+    line-height: 1.7;
+}
+
+.privacy-card .privacy-updated {
+    color: var(--teal-dark);
+    font-size: var(--font-size-sm);
+}
+
+.privacy-back {
+    display: inline-flex;
+    margin-top: 22px;
+    padding: 12px 18px;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--teal);
+    border-radius: 8px;
+}
+
+.privacy-back:hover {
+    background: var(--teal-dark);
+}
+
+/* ===== Vista de teléfono ===== */
+@media (max-width: 750px) {
+    .main-nav {
+        height: auto;
+        min-height: 84px;
+    }
+
+    .main-nav .nav-logo img {
+        width: 64px;
+        height: 70px;
+    }
+
+    .nav-brand-name {
+        font-size: 1.4rem;
+    }
+
+    .main-nav .nav-menu {
+        padding-bottom: 12px;
+    }
+
+    .hero-description,
+    .download-description,
+    .download-note {
+        text-align-last: center;
+    }
+
+    .contacto-container {
+        grid-template-columns: 1fr;
+        width: calc(100% - 32px);
+    }
+
+    .privacy-page {
+        width: calc(100% - 32px);
+    }
+}
+
+@media (max-width: 520px) {
+    .site-chatbot {
+        right: 14px;
+        bottom: 14px;
+    }
+
+    .chat-launcher {
+        min-height: 48px;
+        padding: 0 15px;
+    }
+
+    .chat-launcher > span:not(.chat-launcher-icon) {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        white-space: nowrap;
+    }
+}
+
+@media (max-width: 360px) {
+    .main-nav {
+        padding-right: 14px;
+        padding-left: 14px;
+    }
+
+    .nav-brand-name {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 520px) {
+    .footer-brand-block > p,
+    .footer-contact-block > p {
+        text-align: left;
+    }
+
+    .about-principle {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+}
+
+/* ===== Contacto: ubicación y estado del envío ===== */
+.contacto-container {
+    grid-template-areas:
+        "intro card"
+        "ubicacion card";
+    align-items: start;
+}
+
+.contacto-intro { grid-area: intro; }
+.contacto-card { grid-area: card; }
+
+.contacto-ubicacion {
+    grid-area: ubicacion;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--card-radius);
+    box-shadow: var(--shadow);
+}
+
+.contacto-ubicacion iframe {
+    display: block;
+    width: 100%;
+    height: 240px;
+    border: 0;
+}
+
+.contacto-ubicacion-info {
+    padding: 18px 20px 20px;
+}
+
+.contacto-ubicacion-info h3 {
+    margin: 0 0 12px;
+    color: var(--ink);
+    font-size: var(--font-size-lg);
+}
+
+.contacto-dato {
+    display: flex;
+    gap: 10px;
+    margin: 0 0 10px;
+    color: var(--ink);
+    font-size: var(--font-size-sm);
+    line-height: 1.5;
+}
+
+.contacto-dato a {
+    color: var(--teal-dark);
+    font-weight: 700;
+    word-break: break-word;
+}
+
+.contacto-mapa-link {
+    display: inline-flex;
+    margin-top: 4px;
+    padding: 10px 16px;
+    color: #ffffff;
+    font-size: var(--font-size-sm);
+    font-weight: 700;
+    text-decoration: none;
+    background: var(--teal);
+    border-radius: 8px;
+}
+
+.contacto-mapa-link:hover {
+    background: var(--teal-dark);
+}
+
+.contacto-card button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.contact-status {
+    margin: 0;
+    padding: 12px 14px;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    border-radius: 8px;
+}
+
+.contact-status.is-success {
+    color: #14532d;
+    background: #dcfce7;
+}
+
+.contact-status.is-error {
+    color: #7f1d1d;
+    background: #fee2e2;
+}
+
+@media (max-width: 750px) {
+    .contacto-container {
+        grid-template-areas:
+            "intro"
+            "card"
+            "ubicacion";
+    }
+}
+
+.contacto-icono {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    margin-top: 1px;
+    fill: var(--teal-dark);
+}
