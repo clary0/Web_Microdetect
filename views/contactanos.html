@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <base href="../">
+    <title>Contacto</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/navbar.js" defer></script>
+    <script src="js/chatbot.js" defer></script>
+    <script src="js/contacto.js" defer></script>
+</head>
+
+<body>
+    <div data-navbar></div>
+    <!-- CONTACTO -->
+<section class="contacto-container">
+    <div class="contacto-intro">
+        <p class="eyebrow">HABLEMOS DE TU LABORATORIO</p>
+        <h2 class="titulo">Contáctanos</h2>
+        <p class="contact-description">Cuéntanos qué necesitas y te ayudaremos a encontrar la mejor forma de optimizar tus análisis.</p>
+    </div>
+
+    <div class="contacto-card">
+        <form id="contact-form" novalidate>
+            <input type="text" name="nombre" placeholder="Tu nombre" aria-label="Tu nombre" autocomplete="name" required>
+            <input type="email" name="correo" placeholder="Correo electrónico" aria-label="Correo electrónico" autocomplete="email" required>
+            <input type="text" name="asunto" placeholder="Asunto" aria-label="Asunto" required>
+            <textarea name="mensaje" placeholder="Escribe tu mensaje..." aria-label="Mensaje" required></textarea>
+            <label class="privacy-consent">
+                <input type="checkbox" name="acepta_aviso" required>
+                <span>He leído y acepto el <a href="views/aviso-privacidad.html" target="_blank" rel="noopener">Aviso de Privacidad</a>.</span>
+            </label>
+            <button type="submit">Enviar mensaje</button>
+            <p class="contact-status" role="status" aria-live="polite" hidden></p>
+        </form>
+
+        <div class="privacy-notice" aria-labelledby="privacy-notice-title">
+            <h3 id="privacy-notice-title">Aviso de Privacidad</h3>
+            <p>Los datos que nos compartes en este formulario (nombre, correo electrónico y mensaje) se usan únicamente para responder tu solicitud y darte información sobre Microdetect. No los vendemos ni los compartimos con terceros, y los protegemos con medidas de seguridad administrativas, técnicas y físicas.</p>
+            <p>Puedes ejercer en cualquier momento tus derechos de acceso, rectificación, cancelación u oposición (ARCO). <a href="views/aviso-privacidad.html">Consulta el Aviso de Privacidad completo</a>.</p>
+        </div>
+    </div>
+
+    <div class="contacto-ubicacion" aria-labelledby="ubicacion-title">
+        <iframe
+            title="Mapa de la ubicación de Microdetect"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-93.0197%2C17.2017%2C-93.0118%2C17.2067&amp;layer=mapnik&amp;marker=17.204202880449273%2C-93.01575521707203"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="contacto-ubicacion-info">
+            <h3 id="ubicacion-title">Dónde estamos</h3>
+            <p class="contacto-dato"><svg class="contacto-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> <span>Universidad Tecnológica de la Selva, Unidad Rayón<br>Rayón, Chiapas, C.P. 29740</span></p>
+            <p class="contacto-dato"><svg class="contacto-icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.2-8 5-8-5V6l8 5 8-5z"/></svg> <a href="mailto:sistemamicrodetect@gmail.com">sistemamicrodetect@gmail.com</a></p>
+            <a class="contacto-mapa-link" href="https://www.google.com/maps/search/?api=1&amp;query=17.204202880449273,-93.01575521707203" target="_blank" rel="noopener">Cómo llegar →</a>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <div class="footer-main">
+            <div class="footer-brand-block">
+                <a class="footer-brand" href="index.html"><img src="img/logo-icono.png" alt="">Microdetect</a>
+                <p>Tecnología que acompaña la ciencia. Herramientas digitales para apoyar el análisis microbiológico.</p>
+            </div>
+            <div class="footer-link-block">
+                <h2>Explora</h2>
+                <nav aria-label="Enlaces del pie de página">
+                    <a href="index.html">Inicio</a>
+                    <a href="views/servicios.html">Servicios</a>
+                    <a href="views/descargar.html">Descargar app</a>
+                </nav>
+            </div>
+            <div class="footer-contact-block">
+                <h2>¿Tienes dudas?</h2>
+                <p>Estamos aquí para ayudarte a conocer Microdetect.</p>
+                <div class="footer-contact-actions">
+                    <a class="footer-contact-link" href="views/quienes-somos.html">Quiénes somos</a>
+                    <a class="footer-contact-link" href="views/contactanos.html">Contáctanos <span aria-hidden="true">→</span></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <small>&copy; 2026 Microdetect. Todos los derechos reservados.</small>
+            <span>Hecho para apoyar el trabajo microbiológico</span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>
