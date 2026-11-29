@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "microdetect-a13e6"
+  },
+  "targets": {
+    "microdetect-a13e6": {
+      "hosting": {
+        "microdetect-uts": [
+          "microdetect-uts"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

@@ -1,0 +1,13 @@
+﻿{
+  "hosting": {
+    "target": "microdetect-uts",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**",
+      ".git/**",
+      "**/.git/**"
+    ]
+  }
+}
