@@ -13,6 +13,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: microdetect-deploy
+  cancel-in-progress: false
+
 jobs:
   verificar:
     name: Verificar proyecto
@@ -75,3 +79,21 @@ jobs:
       - name: Publicar sitio web
         id: deployment
         uses: actions/deploy-pages@v4
+
+  desplegar-firebase:
+    name: Desplegar en Firebase Hosting
+    needs: verificar
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Publicar en Firebase Hosting
+        uses: FirebaseExtended/action-hosting-deploy@v0
+        with:
+          firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_MICRODETECT_A13E6 }}
+          projectId: microdetect-a13e6
+          target: microdetect-uts
+          channelId: live
