@@ -8,6 +8,17 @@
       "**/node_modules/**",
       ".git/**",
       "**/.git/**"
+    ],
+    "headers": [
+      {
+        "source": "**/*.apk",
+        "headers": [
+          {
+            "key": "Content-Type",
+            "value": "application/vnd.android.package-archive"
+          }
+        ]
+      }
     ]
   }
 }
